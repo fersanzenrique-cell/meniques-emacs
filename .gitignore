@@ -1,0 +1,15 @@
+# Emacs config repo — .gitignore
+# Machine-local caches and generated files must never be committed.
+# elpa (installed packages), eln-cache (native-comp cache), tree-sitter
+# grammars, auto-save-list, eshell history, and editor backups are all
+# regenerated locally and differ per machine.
+elpa/
+eln-cache/
+tree-sitter/
+auto-save-list/
+eshell/
+transient/
+*.eln
+*.elc
+*~
+*.bak-*
